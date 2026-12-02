@@ -9,7 +9,7 @@
 @source "../src";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
 /*
  * Design system definition.
@@ -145,12 +145,68 @@
 }
 
 @layer base {
-  * {
-    border-color: var(--color-border);
-  }
-
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
   }
+}
+
+/* Hikayat Al-Balad original app styles */
+
+@theme {
+  --font-display: "Reem Kufi", "IBM Plex Sans Arabic", sans-serif;
+  --font-body: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", "IBM Plex Sans Arabic", serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f6f1e7;
+    color: #261c14;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.dark body {
+    background-color: #16110d;
+    color: #f3eadc;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  html[lang="ur"] body,
+  html[lang="ur"] .font-urdu {
+    font-family: var(--font-urdu);
+    line-height: 2.05;
+  }
+
+  html[lang="ur"] h1,
+  html[lang="ur"] h2,
+  html[lang="ur"] h3 {
+    font-family: var(--font-urdu);
+    line-height: 1.85;
+  }
+}
+
+.shelf-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.shelf-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.shelf-scroll::-webkit-scrollbar-thumb {
+  background: rgba(139, 90, 43, 0.28);
+  border-radius: 9999px;
+}
+
+.dark .shelf-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 163, 115, 0.25);
 }

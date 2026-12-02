@@ -1,0 +1,635 @@
+[
+  {
+    "id": "al-balad-intro",
+    "order": 0,
+    "image": "/images/landmarks/al-balad-intro.jpg",
+    "lat": 21.4858,
+    "lng": 39.1862,
+    "name": {
+      "ar": "جدة التاريخية (البلد)",
+      "en": "Historic Jeddah (Al-Balad)",
+      "ur": "تاریخی جدہ (البلد)",
+      "id": "Jeddah Bersejarah (Al-Balad)",
+      "tr": "Tarihi Cidde (El-Beled)",
+      "fr": "Djeddah historique (Al-Balad)"
+    },
+    "type": {
+      "ar": "مقدمة الجولة",
+      "en": "Tour Introduction",
+      "ur": "سیر کا تعارف",
+      "id": "Pengantar Tur",
+      "tr": "Tur Girişi",
+      "fr": "Introduction de la visite"
+    },
+    "story": {
+      "ar": "جدة التاريخية هي قلب جدة القديم، وكانت لقرون ميناءً تجاريًا وبوابة يدخل منها الحجاج القادمون من البحر. سُجّلت في قائمة التراث العالمي لليونسكو عام ٢٠١٤م باسم «جدة التاريخية، بوابة مكة». كانت تحيط بها أسوار لها عدة أبواب، وتنقسم إلى حارات أشهرها: المظلوم والشام واليمن والبحر.",
+      "en": "Historic Jeddah is the old heart of Jeddah, and for centuries it was a commercial port and a gateway through which pilgrims arriving by sea entered. It was inscribed on the UNESCO World Heritage List in 2014 as \"Historic Jeddah, the Gate to Makkah.\" It was surrounded by walls with several gates and is divided into neighborhoods, the most famous of which are Al-Mazloum, Al-Sham, Al-Yemen, and Al-Bahr.",
+      "ur": "تاریخی جدہ قدیم جدہ کا دل ہے، اور صدیوں تک یہ ایک تجارتی بندرگاہ اور وہ دروازہ رہا جہاں سے سمندر کے راستے آنے والے حجاج داخل ہوتے تھے۔ اسے 2014 میں یونیسکو کے عالمی ثقافتی ورثے کی فہرست میں «تاریخی جدہ، مکہ کا دروازہ» کے نام سے درج کیا گیا۔ اس کے گرد کئی دروازوں والی فصیلیں تھیں، اور یہ مختلف محلوں میں تقسیم ہے جن میں سب سے مشہور المظلوم، الشام، الیمن اور البحر ہیں۔",
+      "id": "Jeddah Bersejarah adalah jantung kota tua Jeddah, dan selama berabad-abad menjadi pelabuhan dagang sekaligus gerbang masuk bagi para jamaah haji yang datang melalui jalur laut. Kawasan ini tercatat dalam Daftar Warisan Dunia UNESCO pada tahun 2014 dengan nama \"Jeddah Bersejarah, Gerbang Menuju Makkah.\" Dulu kawasan ini dikelilingi tembok dengan beberapa gerbang dan terbagi menjadi beberapa kampung, yang paling terkenal adalah Al-Mazloum, Al-Sham, Al-Yemen, dan Al-Bahr.",
+      "tr": "Tarihi Cidde, eski Cidde'nin kalbidir ve yüzyıllar boyunca deniz yoluyla gelen hacıların giriş yaptığı ticari bir liman ve kapı olmuştur. 2014 yılında UNESCO Dünya Mirası Listesi'ne \"Tarihi Cidde, Mekke Kapısı\" adıyla kaydedilmiştir. Birkaç kapısı bulunan surlarla çevriliydi ve en ünlüleri El-Mazlum, Eş-Şam, El-Yemen ve El-Bahr olan mahallelere ayrılmıştır.",
+      "fr": "Le Djeddah historique est le cœur ancien de Djeddah ; il fut pendant des siècles un port commercial et une porte d'entrée pour les pèlerins arrivant par la mer. Il a été inscrit sur la liste du patrimoine mondial de l'UNESCO en 2014 sous le nom de « Djeddah historique, la porte de La Mecque ». Il était entouré de remparts dotés de plusieurs portes et se divise en quartiers, dont les plus célèbres sont Al-Mazloum, Al-Sham, Al-Yemen et Al-Bahr."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "official",
+        "source": "اليونسكو",
+        "title": "Historic Jeddah, the Gate to Makkah",
+        "url": "https://whc.unesco.org/en/list/1361"
+      },
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "٨ أبواب لحماية سكان جدة القديمة",
+        "url": "https://okaz.com.sa/article/895094"
+      }
+    ]
+  },
+  {
+    "id": "bait-nassif",
+    "order": 1,
+    "image": "/images/landmarks/bait-nassif.jpg",
+    "lat": 21.48486,
+    "lng": 39.18738,
+    "name": {
+      "ar": "بيت نصيف",
+      "en": "Bait Nassif",
+      "ur": "بیت نصیف",
+      "id": "Rumah Nassif",
+      "tr": "Nasif Evi",
+      "fr": "Maison Nassif"
+    },
+    "type": {
+      "ar": "بيت تاريخي · على سوق العلوي",
+      "en": "Historic House · On Souq Al-Alawi",
+      "ur": "تاریخی گھر · سوق العلوی پر",
+      "id": "Rumah Bersejarah · Di Souq Al-Alawi",
+      "tr": "Tarihi Ev · El-Alevi Çarşısı Üzerinde",
+      "fr": "Maison historique · Sur le Souk Al-Alawi"
+    },
+    "story": {
+      "ar": "يرجع بناء بيت نصيف إلى عام ١٢٨٩هـ تقريبًا، ويُعدّ من أشهر بيوت جدة التاريخية. اكتسب مكانته الكبيرة لما نزل فيه الملك المؤسس عبدالعزيز عند دخوله جدة عام ١٣٤٤هـ (١٩٢٥م)، واتخذه سكنًا له في جدة. كان الملك يستقبل فيه ضيوف الدولة ويستمع لمطالب الناس، ووُقّعت فيه اتفاقيات مع سفراء ومندوبي عدة دول. ويُعدّ معماريًا أول بيت في الحجاز يُبنى على الطراز العثماني. استُخدم في أسقفه ورواشينه خشب مستورد من الهند وإندونيسيا، وتُروى أن أخشاب سفينة إنجليزية غرقت قرب الساحل دخلت في بنائه.",
+      "en": "The construction of Bait Nassif dates back to around 1289 AH, and it is considered one of the most famous historic houses of Jeddah. It gained great prominence when the Founding King Abdulaziz stayed there upon entering Jeddah in 1344 AH (1925 CE) and made it his residence in Jeddah. There, the King received state guests and listened to people's requests, and agreements were signed with ambassadors and delegates of several countries. Architecturally, it is considered the first house in the Hijaz built in the Ottoman style. Wood imported from India and Indonesia was used in its ceilings and rawashin, and it is narrated that timber from an English ship that sank near the coast was used in its construction.",
+      "ur": "بیت نصیف کی تعمیر تقریباً 1289 ہجری کی ہے، اور یہ تاریخی جدہ کے مشہور ترین گھروں میں شمار ہوتا ہے۔ اسے بڑی اہمیت اس وقت حاصل ہوئی جب بانی مملکت شاہ عبدالعزیز 1344 ہجری (1925 عیسوی) میں جدہ میں داخل ہوتے وقت یہاں ٹھہرے اور اسے جدہ میں اپنی رہائش گاہ بنایا۔ بادشاہ یہاں ریاستی مہمانوں کا استقبال کرتے اور لوگوں کے مطالبات سنتے تھے، اور یہاں کئی ممالک کے سفیروں اور مندوبین کے ساتھ معاہدوں پر دستخط ہوئے۔ تعمیراتی لحاظ سے یہ حجاز میں عثمانی طرز پر بنایا گیا پہلا گھر شمار ہوتا ہے۔ اس کی چھتوں اور رواشین میں ہندوستان اور انڈونیشیا سے درآمد شدہ لکڑی استعمال کی گئی، اور روایت کیا جاتا ہے کہ ساحل کے قریب ڈوبنے والے ایک انگریزی جہاز کی لکڑی بھی اس کی تعمیر میں شامل کی گئی۔",
+      "id": "Pembangunan Rumah Nassif diperkirakan berasal dari sekitar tahun 1289 H, dan dianggap sebagai salah satu rumah bersejarah paling terkenal di Jeddah. Rumah ini memperoleh kedudukan pentingnya ketika Raja Pendiri Abdulaziz singgah di sana saat memasuki Jeddah pada tahun 1344 H (1925 M) dan menjadikannya tempat tinggalnya di Jeddah. Di sana Raja menerima tamu negara dan mendengarkan aspirasi rakyat, serta ditandatangani pula berbagai perjanjian dengan duta besar dan utusan beberapa negara. Secara arsitektur, rumah ini dianggap sebagai rumah pertama di Hijaz yang dibangun dengan gaya Utsmaniyah. Pada langit-langit dan rawashin-nya digunakan kayu impor dari India dan Indonesia, dan diriwayatkan bahwa kayu dari kapal Inggris yang karam di dekat pantai ikut digunakan dalam pembangunannya.",
+      "tr": "Nasif Evi'nin inşası yaklaşık Hicri 1289 yılına dayanır ve Tarihi Cidde'nin en ünlü evlerinden biri sayılır. Kurucu Kral Abdülaziz'in Hicri 1344 (Miladi 1925) yılında Cidde'ye girdiğinde burada konaklayıp Cidde'deki ikametgahı yapmasıyla büyük bir önem kazandı. Kral burada devlet konuklarını ağırlar, halkın taleplerini dinlerdi ve burada çeşitli ülkelerin büyükelçileri ve temsilcileriyle anlaşmalar imzalandı. Mimari açıdan Hicaz'da Osmanlı tarzında inşa edilen ilk ev olarak kabul edilir. Tavanlarında ve roşanlarında Hindistan ve Endonezya'dan ithal edilen ahşap kullanılmıştır; ayrıca sahil yakınlarında batan bir İngiliz gemisinin kerestelerinin yapımında kullanıldığı rivayet edilir.",
+      "fr": "La construction de la maison Nassif remonte à environ 1289 de l'Hégire, et elle compte parmi les demeures les plus célèbres du Djeddah historique. Elle a acquis son grand prestige lorsque le roi fondateur Abdelaziz y séjourna à son entrée à Djeddah en 1344 H (1925) et en fit sa résidence à Djeddah. Le roi y recevait les hôtes d'État et écoutait les demandes des citoyens, et des accords y furent signés avec les ambassadeurs et représentants de plusieurs pays. Sur le plan architectural, elle est considérée comme la première maison du Hedjaz bâtie dans le style ottoman. Du bois importé d'Inde et d'Indonésie a été utilisé pour ses plafonds et ses moucharabiehs (rawashin), et l'on rapporte que le bois d'un navire anglais ayant coulé près de la côte servit à sa construction."
+    },
+    "quickFact": {
+      "ar": "مساحته نحو ٩٠٠ متر وفيه قرابة ٤٠ غرفة، والدور الرابع فيه فتحات «ملقف الهواء» لتلطيف الجو.",
+      "en": "Its area is about 900 square meters with roughly 40 rooms, and the fourth floor has wind-catcher openings (malqaf al-hawa) to cool the air.",
+      "ur": "اس کا رقبہ تقریباً 900 میٹر ہے اور اس میں قریباً 40 کمرے ہیں، جبکہ چوتھی منزل پر ہوا کو ٹھنڈا رکھنے کے لیے «ملقف الهواء» (ہوا دان) کے روزن بنے ہوئے ہیں۔",
+      "id": "Luasnya sekitar 900 meter persegi dengan kurang lebih 40 ruangan, dan lantai keempatnya memiliki bukaan penangkap angin (malqaf al-hawa) untuk menyejukkan udara.",
+      "tr": "Alanı yaklaşık 900 metrekare olup 40'a yakın odası vardır ve dördüncü katında havayı serinletmek için «melkaf el-heva» (rüzgar yakalayıcı) açıklıkları bulunur.",
+      "fr": "Sa superficie est d'environ 900 mètres carrés avec près de 40 pièces, et le quatrième étage comporte des ouvertures « malqaf al-hawa » (capteurs de vent) pour rafraîchir l'air."
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "source": "سعوديبيديا",
+        "title": "بيت نصيف",
+        "url": "https://saudipedia.com/بيت-نصيف"
+      },
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "بيت نصيف.. مختصر تاريخ جدة",
+        "url": "https://okaz.com.sa/news/local/2184165"
+      },
+      {
+        "kind": "press",
+        "source": "المدينة",
+        "title": "بيت نصيف.. قرن ونصف في وجه الزمن",
+        "url": "https://al-madina.com/article/23053"
+      }
+    ]
+  },
+  {
+    "id": "bait-al-matbouli",
+    "order": 2,
+    "image": "/images/landmarks/bait-al-matbouli.jpg",
+    "lat": 21.48365,
+    "lng": 39.18743,
+    "name": {
+      "ar": "بيت المتبولي",
+      "en": "Bait Al-Matbouli",
+      "ur": "بیت المتبولی",
+      "id": "Rumah Al-Matbouli",
+      "tr": "El-Metbuli Evi",
+      "fr": "Maison Al-Matbouli"
+    },
+    "type": {
+      "ar": "بيت حجازي · حارة اليمن",
+      "en": "Hijazi House · Al-Yemen Quarter",
+      "ur": "حجازی گھر · حارہ الیمن",
+      "id": "Rumah Hijazi · Kampung Al-Yemen",
+      "tr": "Hicaz Evi · El-Yemen Mahallesi",
+      "fr": "Maison hedjazie · Quartier Al-Yemen"
+    },
+    "story": {
+      "ar": "يقع بيت المتبولي في حارة اليمن، ومدخله الرئيس يطل على سوق العلوي. يُعدّ من أقدم بيوت جدة التاريخية، إذ يعود بناؤه إلى ما قبل نحو ٤٠٠ عام. يتكون من أربعة طوابق ومدخلين مستقلين، وفيه صهريجان كانا يُستخدمان لتخزين مياه الأمطار، ومجلسان: واحد لكبار العائلة وآخر في الأسفل للشباب. أما الطابق الثاني فيُسمّى «بيت الجدة»، وفيه «بيت الخزين» لحفظ طعام الأسرة. عُرفت العائلة بالكرم، فكانت تستضيف الحجاج شهرًا كاملًا، ويجتمع عندها أهل الحي في رمضان والأعياد. رمّمه ورثة آل المتبولي وأصبح متحفًا تراثيًا.",
+      "en": "Bait Al-Matbouli is located in the Al-Yemen quarter, and its main entrance overlooks Souq Al-Alawi. It is considered one of the oldest houses in Historic Jeddah, as its construction dates back about 400 years. It consists of four floors and two separate entrances, and contains two cisterns that were used to store rainwater, as well as two majlis reception rooms: one for the family elders and another below for the youth. The second floor is called \"Bait Al-Jaddah\" (Grandmother's House) and includes \"Bait Al-Khazin\" (the Pantry) for storing the family's food. The family was known for generosity, hosting pilgrims for an entire month, and neighbors gathered there during Ramadan and Eid. The Al-Matbouli heirs restored it, and it became a heritage museum.",
+      "ur": "بیت المتبولی حارہ الیمن میں واقع ہے، اور اس کا مرکزی دروازہ سوق العلوی کی طرف کھلتا ہے۔ یہ تاریخی جدہ کے قدیم ترین گھروں میں شمار ہوتا ہے، کیونکہ اس کی تعمیر تقریباً 400 سال قبل ہوئی تھی۔ یہ چار منزلوں اور دو الگ داخلی راستوں پر مشتمل ہے، اس میں بارش کا پانی ذخیرہ کرنے کے دو حوض اور دو مجلسیں ہیں: ایک خاندان کے بزرگوں کے لیے اور دوسری نیچے نوجوانوں کے لیے۔ دوسری منزل کو «بیت الجدہ» (دادی کا گھر) کہا جاتا ہے، اور اس میں خاندان کا کھانا محفوظ رکھنے کے لیے «بیت الخزین» موجود ہے۔ یہ خاندان سخاوت کے لیے مشہور تھا، چنانچہ وہ حجاج کی پورے ایک مہینے تک میزبانی کرتا تھا اور رمضان و عیدین میں محلے کے لوگ ان کے ہاں جمع ہوتے تھے۔ آل المتبولی کے ورثا نے اس کی مرمت کی اور یہ ایک ثقافتی عجائب گھر بن گیا۔",
+      "id": "Rumah Al-Matbouli terletak di Kampung Al-Yemen, dan pintu masuk utamanya menghadap Souq Al-Alawi. Rumah ini termasuk salah satu rumah tertua di Jeddah Bersejarah karena pembangunannya berasal dari sekitar 400 tahun yang lalu. Terdiri dari empat lantai dan dua pintu masuk terpisah, di dalamnya terdapat dua bak penampungan untuk menyimpan air hujan, serta dua ruang majelis: satu untuk sesepuh keluarga dan satu lagi di bawah untuk kaum muda. Lantai kedua disebut \"Rumah Nenek\" (Bait Al-Jaddah), dan di dalamnya terdapat \"Rumah Penyimpanan\" (Bait Al-Khazin) untuk menyimpan bahan makanan keluarga. Keluarga ini dikenal sangat dermawan; mereka menjamu para jamaah haji selama sebulan penuh, dan warga sekitar berkumpul di sana pada bulan Ramadan dan hari raya. Ahli waris keluarga Al-Matbouli merestorasi rumah ini hingga menjadi museum warisan budaya.",
+      "tr": "El-Metbuli Evi, El-Yemen Mahallesi'nde yer alır ve ana girişi El-Alevi Çarşısı'na bakar. İnşası yaklaşık 400 yıl öncesine dayandığından Tarihi Cidde'nin en eski evlerinden biri kabul edilir. Dört kattan ve iki bağımsız girişten oluşur; yağmur suyunu depolamak için kullanılan iki sarnıcı ve iki oturma odası (meclis) vardır: biri ailenin büyükleri için, diğeri alt katta gençler için. İkinci kat «Büyükanne Evi» (Beytü'l-Cedde) olarak adlandırılır ve burada ailenin yiyeceklerini saklamak için «Kiler Odası» (Beytü'l-Hazin) bulunur. Aile cömertliğiyle tanınırdı; hacıları bir ay boyunca ağırlar ve mahalle sakinleri Ramazan ile bayramlarda burada toplanırdı. El-Metbuli varisleri evi restore etti ve bir miras müzesine dönüştü.",
+      "fr": "La maison Al-Matbouli se situe dans le quartier Al-Yemen et son entrée principale donne sur le Souk Al-Alawi. Elle compte parmi les plus anciennes demeures du Djeddah historique, sa construction remontant à environ 400 ans. Elle comprend quatre étages et deux entrées indépendantes, avec deux citernes autrefois utilisées pour stocker l'eau de pluie et deux salons (majlis) : l'un pour les aînés de la famille et l'autre en bas pour les jeunes. Le deuxième étage s'appelle « la Maison de la Grand-mère » (Bait Al-Jaddah) et renferme « la Réserve » (Bait Al-Khazin) pour conserver les vivres de la famille. La famille était réputée pour sa générosité : elle accueillait les pèlerins pendant un mois entier et les voisins s'y réunissaient durant le Ramadan et les fêtes de l'Aïd. Les héritiers Al-Matbouli l'ont restaurée et elle est devenue un musée du patrimoine."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "official",
+        "source": "سعوديبيديا",
+        "title": "أين يقع بيت المتبولي؟ (نقلًا عن واس)",
+        "url": "https://saudipedia.com/ar/أين-يقع-بيت-المتبولي؟"
+      },
+      {
+        "kind": "press",
+        "source": "الرياض",
+        "title": "بيت المتبولي",
+        "url": "https://alriyadh.com/2003984"
+      },
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "خطة آل المتبولي لترميم البيت",
+        "url": "https://okaz.com.sa/ampArticle/909078"
+      }
+    ]
+  },
+  {
+    "id": "masjid-al-shafii",
+    "order": 3,
+    "image": "/images/landmarks/masjid-al-shafii.jpg",
+    "lat": 21.48653,
+    "lng": 39.18873,
+    "name": {
+      "ar": "مسجد الشافعي",
+      "en": "Al-Shafi'i Mosque",
+      "ur": "مسجد شافعی",
+      "id": "Masjid Al-Syafi'i",
+      "tr": "Şafii Camii",
+      "fr": "Mosquée Al-Chafi'i"
+    },
+    "type": {
+      "ar": "مسجد تاريخي · حارة المظلوم",
+      "en": "Historic Mosque · Al-Mazloum Quarter",
+      "ur": "تاریخی مسجد · حارہ المظلوم",
+      "id": "Masjid Bersejarah · Kampung Al-Mazloum",
+      "tr": "Tarihi Cami · El-Mazlum Mahallesi",
+      "fr": "Mosquée historique · Quartier Al-Mazloum"
+    },
+    "story": {
+      "ar": "يُعرف مسجد الشافعي عند أهل جدة باسم «الجامع العتيق»، ويُنسب إلى الإمام محمد بن إدريس الشافعي. يقع في حارة المظلوم بسوق الجامع، ويُعدّ من أقدم مساجد جدة، ويُقال إن منارته بُنيت في القرن السابع الهجري. بُني بمواد جدة التقليدية: الخشب والطين البحري والحجر المنقبي. شكله مربع ووسطه مكشوف للتهوية والإضاءة، وبجوار محرابه منبر خشبي يعود تاريخه إلى عام ٩٤٠هـ. خضع لترميم شامل وأُعيد افتتاحه في شعبان ١٤٣٦هـ (٢٠١٥م).",
+      "en": "Al-Shafi'i Mosque is known among the people of Jeddah as \"Al-Jami' Al-Atiq\" (the Ancient Mosque) and is attributed to Imam Muhammad ibn Idris al-Shafi'i. It is located in the Al-Mazloum quarter at Souq Al-Jami' and is considered one of the oldest mosques in Jeddah; it is said that its minaret was built in the seventh century AH. It was built with Jeddah's traditional materials: wood, marine clay, and coral limestone (mangabi stone). Its layout is square with an open courtyard in the middle for ventilation and lighting, and beside its mihrab stands a wooden minbar dating back to 940 AH. It underwent comprehensive restoration and was reopened in Sha'ban 1436 AH (2015 CE).",
+      "ur": "مسجد شافعی کو جدہ کے لوگ «الجامع العتیق» کے نام سے جانتے ہیں، اور یہ امام محمد بن ادریس شافعی سے منسوب ہے۔ یہ حارہ المظلوم میں سوق الجامع کے پاس واقع ہے اور جدہ کی قدیم ترین مساجد میں شمار ہوتی ہے؛ کہا جاتا ہے کہ اس کا مینار ساتویں صدی ہجری میں تعمیر ہوا۔ اسے جدہ کے روایتی مواد: لکڑی، سمندری مٹی اور منقبی پتھر (مرجانی پتھر) سے بنایا گیا۔ اس کی شکل مربع ہے اور ہوا و روشنی کے لیے اس کا درمیانی حصہ کھلا ہے، جبکہ محراب کے ساتھ لکڑی کا ایک منبر ہے جو 940 ہجری کا ہے۔ اس کی جامع مرمت کی گئی اور شعبان 1436 ہجری (2015 عیسوی) میں اسے دوبارہ کھولا گیا۔",
+      "id": "Masjid Al-Syafi'i dikenal oleh penduduk Jeddah dengan nama \"Al-Jami' Al-Atiq\" (Masjid Kuno) dan dinisbatkan kepada Imam Muhammad bin Idris al-Syafi'i. Terletak di Kampung Al-Mazloum di kawasan Souq Al-Jami', masjid ini termasuk masjid tertua di Jeddah, dan konon menaranya dibangun pada abad ketujuh Hijriah. Masjid ini dibangun dengan bahan tradisional Jeddah: kayu, lumpur laut, dan batu karang mangabi. Bentuknya persegi dengan bagian tengah terbuka untuk ventilasi dan pencahayaan, dan di samping mihrabnya terdapat mimbar kayu yang berasal dari tahun 940 H. Masjid ini telah menjalani pemugaran menyeluruh dan dibuka kembali pada bulan Sya'ban 1436 H (2015 M).",
+      "tr": "Şafii Camii, Cidde halkı arasında «Kadim Cami» (el-Camiü'l-Atik) adıyla bilinir ve İmam Muhammed bin İdris eş-Şafii'ye nispet edilir. El-Mazlum Mahallesi'ndeki Cami Çarşısı'nda yer alır ve Cidde'nin en eski camilerinden biri sayılır; minaresinin Hicri yedinci yüzyılda inşa edildiği söylenir. Cidde'nin geleneksel malzemeleri olan ahşap, deniz kili ve mercan taşı (mangabi taşı) ile inşa edilmiştir. Kare planlıdır ve ortası havalandırma ile aydınlatma için açıktır; mihrabının yanında Hicri 940 yılına tarihlenen ahşap bir minber bulunur. Kapsamlı bir restorasyondan geçmiş ve Şaban 1436'da (2015) yeniden ibadete açılmıştır.",
+      "fr": "La mosquée Al-Chafi'i est connue des habitants de Djeddah sous le nom de « l'Ancienne Mosquée » (Al-Jami' Al-Atiq) et est rattachée à l'imam Mohammed ibn Idris al-Chafi'i. Située dans le quartier Al-Mazloum, au Souk Al-Jami', elle figure parmi les plus anciennes mosquées de Djeddah ; on dit que son minaret fut construit au VIIe siècle de l'Hégire. Elle a été édifiée avec les matériaux traditionnels de Djeddah : le bois, l'argile marine et la pierre corallienne (mangabi). De plan carré, elle possède une cour centrale ouverte pour la ventilation et la lumière, et près de son mihrab se trouve un minbar en bois datant de 940 H. Elle a fait l'objet d'une restauration complète et a rouvert en Chaabane 1436 H (2015)."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "official",
+        "source": "سعوديبيديا",
+        "title": "مسجد الشافعي (نقلًا عن أمانة جدة وواس وهيئة التراث)",
+        "url": "https://saudipedia.com/مسجد-الشافعي"
+      },
+      {
+        "kind": "press",
+        "source": "العربية",
+        "title": "مسجد الشافعي يضم جدة التاريخية لقائمة التراث (18/04/2014)",
+        "url": "https://alarabiya.net"
+      },
+      {
+        "kind": "press",
+        "source": "المدينة",
+        "title": "مساجد جدة الأثرية",
+        "url": "https://al-madina.com/ampArticle/912087"
+      }
+    ]
+  },
+  {
+    "id": "masjid-al-mimar",
+    "order": 4,
+    "image": "/images/landmarks/masjid-al-mimar.jpg",
+    "lat": 21.48477,
+    "lng": 39.18462,
+    "name": {
+      "ar": "مسجد المعمار",
+      "en": "Al-Mimar Mosque",
+      "ur": "مسجد المعمار",
+      "id": "Masjid Al-Mimar",
+      "tr": "El-Mimar Camii",
+      "fr": "Mosquée Al-Mimar"
+    },
+    "type": {
+      "ar": "مسجد تاريخي · شارع العلوي",
+      "en": "Historic Mosque · Al-Alawi Street",
+      "ur": "تاریخی مسجد · شارع العلوی",
+      "id": "Masjid Bersejarah · Jalan Al-Alawi",
+      "tr": "Tarihi Cami · El-Alevi Caddesi",
+      "fr": "Mosquée historique · Rue Al-Alawi"
+    },
+    "story": {
+      "ar": "يقع مسجد المعمار على شارع العلوي عند مدخل الطريق المؤدي إلى السوق، وكان مقصدًا لروّاد السوق. سُمّي بالمعمار نسبةً إلى من شيّده، مصطفى معمار باشا. يُعدّ ثاني المساجد التاريخية في البلد بعد مسجد الشافعي. يتميّز بمنارته البيضاء النحيفة المدبّبة التي تُرى من بعيد، وتشبه قناديله وسقوفه الخشبية التصميم القديم للمسجد النبوي. رُمّم ضمن البرنامج الوطني للعناية بالمساجد التاريخية، وافتُتح بعد الترميم في ٢٩ شعبان ١٤٣٩هـ (١٥ مايو ٢٠١٨م)، وما زالت تُقام فيه الصلوات.",
+      "en": "Al-Mimar Mosque is located on Al-Alawi Street at the entrance of the road leading to the market and was a destination for marketgoers. It was named Al-Mimar after its builder, Mustafa Mimar Pasha. It is considered the second historic mosque in Al-Balad after Al-Shafi'i Mosque. It is distinguished by its slender, pointed white minaret that can be seen from afar, and its lamps and wooden ceilings resemble the old design of the Prophet's Mosque. It was restored under the National Program for the Care of Historic Mosques and reopened after restoration on 29 Sha'ban 1439 AH (15 May 2018), and prayers are still held there.",
+      "ur": "مسجد المعمار شارع العلوی پر بازار کی طرف جانے والے راستے کے آغاز پر واقع ہے، اور بازار آنے والوں کا مرکز رہی ہے۔ اس کا نام المعمار اس کے بانی مصطفیٰ معمار پاشا کی نسبت سے رکھا گیا۔ یہ مسجد شافعی کے بعد البلد کی دوسری تاریخی مسجد شمار ہوتی ہے۔ اس کی پہچان اس کا سفید، پتلا اور نوکدار مینار ہے جو دور سے نظر آتا ہے، جبکہ اس کے فانوس اور لکڑی کی چھتیں مسجد نبوی کے قدیم طرزِ تعمیر سے مشابہت رکھتی ہیں۔ اس کی مرمت تاریخی مساجد کی دیکھ بھال کے قومی پروگرام کے تحت کی گئی اور مرمت کے بعد 29 شعبان 1439 ہجری (15 مئی 2018) کو اس کا افتتاح ہوا، اور اس میں اب بھی نمازیں ادا کی جاتی ہیں۔",
+      "id": "Masjid Al-Mimar terletak di Jalan Al-Alawi di pintu masuk jalur menuju pasar dan menjadi tujuan bagi para pengunjung pasar. Masjid ini dinamai Al-Mimar sesuai nama pendirinya, Mustafa Mimar Pasha. Masjid ini dianggap sebagai masjid bersejarah kedua di Al-Balad setelah Masjid Al-Syafi'i. Ciri khasnya adalah menara putihnya yang ramping dan runcing yang tampak dari kejauhan, sementara lampu-lampu dan langit-langit kayunya menyerupai desain lama Masjid Nabawi. Masjid ini dipugar melalui Program Nasional Pemeliharaan Masjid Bersejarah, dibuka kembali setelah pemugaran pada 29 Sya'ban 1439 H (15 Mei 2018), dan salat masih terus dilaksanakan di dalamnya.",
+      "tr": "El-Mimar Camii, El-Alevi Caddesi üzerinde çarşıya giden yolun girişinde yer alır ve çarşı ziyaretçilerinin uğrak noktasıydı. Adını kendisini inşa ettiren Mustafa Mimar Paşa'dan almıştır. El-Beled'deki Şafii Camii'nden sonraki ikinci tarihi cami kabul edilir. Uzaktan görülebilen ince, sivri beyaz minaresiyle öne çıkar; kandilleri ve ahşap tavanları Mescid-i Nebevi'nin eski tasarımını andırır. Tarihi Camileri Koruma Ulusal Programı kapsamında restore edilmiş, restorasyonun ardından 29 Şaban 1439 (15 Mayıs 2018) tarihinde yeniden açılmıştır ve içinde halen namaz kılınmaktadır.",
+      "fr": "La mosquée Al-Mimar se trouve dans la rue Al-Alawi, à l'entrée du chemin menant au souk, et était très fréquentée par les visiteurs du marché. Elle doit son nom à son bâtisseur, Mustafa Mimar Pacha. Elle est considérée comme la deuxième mosquée historique d'Al-Balad après la mosquée Al-Chafi'i. Elle se distingue par son fin minaret blanc effilé visible de loin, et ses lanternes ainsi que ses plafonds en bois rappellent l'ancien style de la Mosquée du Prophète. Elle a été restaurée dans le cadre du Programme national de préservation des mosquées historiques, rouverte après travaux le 29 Chaabane 1439 H (15 mai 2018), et les prières y sont toujours célébrées."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "official",
+        "source": "سعوديبيديا",
+        "title": "مسجد المعمار (نقلًا عن وزارة السياحة وأمانة جدة)",
+        "url": "https://saudipedia.com/مسجد-المعمار"
+      },
+      {
+        "kind": "press",
+        "source": "Google Arts & Culture",
+        "title": "مسجد المعمار: جوهرة خفية في جدة التاريخية",
+        "url": "https://artsandculture.google.com"
+      }
+    ]
+  },
+  {
+    "id": "masjid-othman-bin-affan",
+    "order": 5,
+    "image": "/images/landmarks/masjid-othman-bin-affan.jpg",
+    "lat": 21.4864,
+    "lng": 39.18588,
+    "name": {
+      "ar": "مسجد عثمان بن عفان (مسجد الأبنوس)",
+      "en": "Othman bin Affan Mosque (Ebony Mosque)",
+      "ur": "مسجد عثمان بن عفان (مسجد آبنوس)",
+      "id": "Masjid Utsman bin Affan (Masjid Eboni)",
+      "tr": "Osman bin Affan Camii (Abanoz Camii)",
+      "fr": "Mosquée Othman ibn Affan (Mosquée d'Ébène)"
+    },
+    "type": {
+      "ar": "مسجد أثري · حارة المظلوم",
+      "en": "Archaeological Mosque · Al-Mazloum Quarter",
+      "ur": "تاریخی و اثری مسجد · حارہ المظلوم",
+      "id": "Masjid Arkeologis · Kampung Al-Mazloum",
+      "tr": "Arkeolojik Cami · El-Mazlum Mahallesi",
+      "fr": "Mosquée archéologique · Quartier Al-Mazloum"
+    },
+    "story": {
+      "ar": "يُعرف أيضًا بمسجد الأبنوس، لوجود ساريتين من خشب الأبنوس فيه، وقد ذكره الرحالة ابن جبير وابن بطوطة. يرتبط اسمه بالخليفة عثمان بن عفان الذي أمر بأن تكون جدة ميناءً لمكة بدل الشعيبة. في عام ٢٠٢٤م أعلن برنامج جدة التاريخية بالتعاون مع هيئة التراث نتائج التنقيب فيه: عُثر على ساريتين مثمّنتين من الأبنوس عند جانبي المحراب، تعودان إلى القرنين الأول والثاني الهجريين، وأصل خشبهما من جزيرة سيلان في المحيط الهندي. كشفت التنقيبات سبع مراحل معمارية للمسجد، ومواد أثرية يعود بعضها إلى نحو ١٢٠٠ عام، وأظهرت أنه ظل مستخدمًا أكثر من ١٣٠٠ عام.",
+      "en": "It is also known as the Ebony Mosque due to the presence of two ebony-wood columns inside it, and it was mentioned by the travelers Ibn Jubayr and Ibn Battuta. Its name is associated with the Caliph Othman bin Affan, who ordered Jeddah to be the port of Makkah instead of Al-Shu'aybah. In 2024, the Historic Jeddah Program in cooperation with the Heritage Commission announced the excavation findings there: two octagonal ebony columns were found flanking the mihrab, dating back to the first and second centuries AH, with their wood originating from the island of Ceylon in the Indian Ocean. The excavations revealed seven architectural phases of the mosque and archaeological materials some of which date back around 1,200 years, showing that it remained in use for more than 1,300 years.",
+      "ur": "اسے مسجد آبنوس بھی کہا جاتا ہے کیونکہ اس میں آبنوس کی لکڑی کے دو ستون موجود ہیں، اور سیاح ابن جبیر اور ابن بطوطہ نے بھی اس کا ذکر کیا ہے۔ اس کا نام خلیفہ عثمان بن عفان سے منسوب ہے جنہوں نے الشعیبہ کے بجائے جدہ کو مکہ کی بندرگاہ بنانے کا حکم دیا تھا۔ 2024 میں تاریخی جدہ پروگرام نے ہیئۃ التراث (ورثہ کمیشن) کے تعاون سے یہاں کھدائی کے نتائج کا اعلان کیا: محراب کے دونوں اطراف آبنوس کے دو مثمن ستون ملے جو پہلی اور دوسری صدی ہجری سے تعلق رکھتے ہیں، اور ان کی لکڑی بحر ہند کے جزیرے سیلان سے لائی گئی تھی۔ کھدائی سے مسجد کے سات تعمیراتی مراحل اور ایسے آثار قدیمہ دریافت ہوئے جن میں سے بعض تقریباً 1200 سال پرانے ہیں، اور ان سے ظاہر ہوا کہ یہ مسجد 1300 سال سے زائد عرصے تک استعمال میں رہی۔",
+      "id": "Masjid ini juga dikenal sebagai Masjid Eboni karena adanya dua tiang kayu eboni di dalamnya, dan telah disebut oleh para pengelana Ibnu Jubair dan Ibnu Batutah. Namanya terkait dengan Khalifah Utsman bin Affan yang memerintahkan agar Jeddah menjadi pelabuhan bagi Makkah menggantikan Al-Syu'aibah. Pada tahun 2024, Program Jeddah Bersejarah bekerja sama dengan Komisi Warisan mengumumkan hasil penggaliannya: ditemukan dua tiang eboni segi delapan di kedua sisi mihrab yang berasal dari abad pertama dan kedua Hijriah, dengan kayu yang berasal dari Pulau Ceylon di Samudra Hindia. Penggalian itu mengungkap tujuh fase arsitektur masjid serta temuan arkeologis yang sebagian berusia sekitar 1.200 tahun, dan menunjukkan bahwa masjid ini tetap digunakan selama lebih dari 1.300 tahun.",
+      "tr": "İçinde abanoz ağacından iki sütun bulunması nedeniyle Abanoz Camii olarak da bilinir ve seyyahlar İbn Cübeyr ile İbn Battuta tarafından anılmıştır. Adı, Şuaybe yerine Cidde'nin Mekke'nin limanı olmasını emreden Halife Osman bin Affan ile ilişkilendirilir. 2024 yılında Tarihi Cidde Programı, Miras Komisyonu ile iş birliği içinde buradaki kazı sonuçlarını açıkladı: Mihrabın iki yanında Hicri birinci ve ikinci yüzyıllara tarihlenen, ahşabı Hint Okyanusu'ndaki Seylan Adası'ndan gelen sekizgen iki abanoz sütun bulundu. Kazılar caminin yedi mimari evresini ve bazıları yaklaşık 1.200 yıl öncesine uzanan arkeolojik kalıntıları ortaya çıkardı ve caminin 1.300 yıldan fazla süredir kullanımda kaldığını gösterdi.",
+      "fr": "Elle est également connue sous le nom de mosquée d'Ébène en raison de la présence de deux colonnes en bois d'ébène, et a été mentionnée par les voyageurs Ibn Jubayr et Ibn Battûta. Son nom est lié au calife Othman ibn Affan, qui ordonna que Djeddah devienne le port de La Mecque à la place d'Al-Chouaïba. En 2024, le Programme du Djeddah historique, en collaboration avec la Commission du patrimoine, a annoncé les résultats des fouilles : deux colonnes octogonales en ébène ont été mises au jour de part et d'autre du mihrab, datant des Ier et IIe siècles de l'Hégire, dont le bois provient de l'île de Ceylan dans l'océan Indien. Les fouilles ont révélé sept phases architecturales de la mosquée et des vestiges archéologiques remontant pour certains à environ 1 200 ans, montrant qu'elle est restée en usage pendant plus de 1 300 ans."
+    },
+    "quickFact": {
+      "ar": "صورة المحراب المحفور اللي عندكم هي من أعمال التنقيب هذه.",
+      "en": "The photo of the excavated mihrab shown here is from these excavation works.",
+      "ur": "آپ کے پاس موجود کھدائی شدہ محراب کی یہ تصویر انہی کھدائی کے کاموں کی ہے۔",
+      "id": "Foto mihrab hasil penggalian yang ada pada Anda ini berasal dari pekerjaan ekskavasi tersebut.",
+      "tr": "Burada gördüğünüz kazıdan çıkarılmış mihrap fotoğrafı bu kazı çalışmalarına aittir.",
+      "fr": "La photo du mihrab mis au jour présentée ici provient de ces travaux de fouilles."
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "source": "جريدة أم القرى (واس)",
+        "title": "اكتشاف أنماط معمارية بمسجد عثمان بن عفان",
+        "url": "https://uqn.gov.sa/details?p=24631"
+      },
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "اكتشاف ساريتين من خشب الأبنوس",
+        "url": "https://okaz.com.sa/ampArticle/2156854"
+      },
+      {
+        "kind": "press",
+        "source": "العربية",
+        "title": "مسجد عثمان بن عفان يوثق ١٣ قرنًا (17/03/2026)",
+        "url": "https://alarabiya.net"
+      },
+      {
+        "kind": "press",
+        "source": "الوطن",
+        "title": "مساجد جدة التاريخية (ذكر ابن جبير وابن بطوطة)",
+        "url": "https://alwatan.com.sa/article/1076253"
+      }
+    ]
+  },
+  {
+    "id": "bait-zenel",
+    "order": 6,
+    "image": "/images/landmarks/bait-zenel.jpg",
+    "lat": 21.4892,
+    "lng": 39.1853,
+    "name": {
+      "ar": "بيت زينل",
+      "en": "Bait Zenel",
+      "ur": "بیت زینل",
+      "id": "Rumah Zenel",
+      "tr": "Zeynel Evi",
+      "fr": "Maison Zenel"
+    },
+    "type": {
+      "ar": "بيت تاريخي · حارة الشام",
+      "en": "Historic House · Al-Sham Quarter",
+      "ur": "تاریخی گھر · حارہ الشام",
+      "id": "Rumah Bersejarah · Kampung Al-Sham",
+      "tr": "Tarihi Ev · Eş-Şam Mahallesi",
+      "fr": "Maison historique · Quartier Al-Sham"
+    },
+    "story": {
+      "ar": "يقع بيت زينل، أو بيت يوسف زينل علي رضا، في حارة الشام مقابل السور الشمالي لجدة. بدأ الشيخ يوسف بن زينل علي رضا بناءه عام ١٩٣٠م، واستعان فيه بحرفيين ومهندسين من الهند، وبناه بمواد كانت حديثة في وقتها مثل الإسمنت والجير والطوب، فصار مختلفًا عن البيوت التقليدية حوله. لفت البيت نظر طلعت حرب، مؤسس شركة مصر للملاحة البحرية، فاختاره ليكون فرع «فندق مصر» في جدة، وصار فندقًا يقصده الحجاج، خاصة القادمين من مصر، لأنه كان مجهزًا بالكهرباء والمراوح والثلاجات. وفي عام ١٩٤٤م أصبح مقرًا لمكاتب أرامكو في جدة لعقود، ولهذا يُعرف اليوم أيضًا باسم «بيت أرامكو».",
+      "en": "Bait Zenel, or the House of Yusuf Zenel Ali Reza, is located in the Al-Sham quarter opposite the northern wall of Jeddah. Sheikh Yusuf bin Zenel Ali Reza began building it in 1930, employing craftsmen and engineers from India and using materials that were modern at the time such as cement, lime, and brick, making it different from the traditional houses around it. The house caught the attention of Talaat Harb, founder of the Misr Maritime Navigation Company, who chose it to be the Jeddah branch of \"Hotel Misr,\" and it became a hotel frequented by pilgrims, especially those coming from Egypt, because it was equipped with electricity, fans, and refrigerators. In 1944, it became the headquarters for Aramco's offices in Jeddah for decades, which is why it is also known today as \"Bait Aramco.\"",
+      "ur": "بیت زینل، یا بیت یوسف زینل علی رضا، حارہ الشام میں جدہ کی شمالی فصیل کے سامنے واقع ہے۔ شیخ یوسف بن زینل علی رضا نے 1930 میں اس کی تعمیر شروع کی، جس میں ہندوستان کے کاریگروں اور انجینئروں کی مدد لی گئی اور اس وقت کے جدید مواد مثلاً سیمنٹ، چونے اور اینٹوں سے اسے تعمیر کیا گیا، چنانچہ یہ اپنے اردگرد کے روایتی گھروں سے مختلف بن گیا۔ اس گھر نے مصر میری ٹائم نیویگیشن کمپنی کے بانی طلعت حرب کی توجہ مبذول کی، جنہوں نے اسے جدہ میں «فندق مصر» کی شاخ کے لیے منتخب کیا، اور یہ حجاج بالخصوص مصر سے آنے والوں کا پسندیدہ ہوٹل بن گیا کیونکہ یہ بجلی، پنکھوں اور ریفریجریٹرز سے لیس تھا۔ 1944 میں یہ کئی دہائیوں تک جدہ میں آرامکو کے دفاتر کا مرکز بن گیا، اسی لیے آج اسے «بیت آرامکو» بھی کہا جاتا ہے۔",
+      "id": "Rumah Zenel, atau Rumah Yusuf Zenel Ali Reza, terletak di Kampung Al-Sham tepat di seberang tembok utara Jeddah. Syekh Yusuf bin Zenel Ali Reza mulai membangunnya pada tahun 1930 dengan bantuan para pengrajin dan insinyur dari India serta menggunakan material yang tergolong modern pada masanya seperti semen, kapur, dan batu bata, sehingga tampak berbeda dari rumah-rumah tradisional di sekitarnya. Rumah ini menarik perhatian Talaat Harb, pendiri Perusahaan Pelayaran Maritim Misr, yang memilihnya sebagai cabang \"Hotel Misr\" di Jeddah, dan menjadi hotel yang dituju para jamaah haji, terutama dari Mesir, karena telah dilengkapi listrik, kipas angin, dan lemari es. Pada tahun 1944, rumah ini menjadi kantor pusat Aramco di Jeddah selama beberapa dekade, sehingga kini juga dikenal sebagai \"Rumah Aramco.\"",
+      "tr": "Zeynel Evi veya Yusuf Zeynel Ali Rıza Evi, Eş-Şam Mahallesi'nde Cidde'nin kuzey surlarının karşısında yer alır. Şeyh Yusuf bin Zeynel Ali Rıza binanın yapımına 1930 yılında Hindistan'dan zanaatkarlar ve mühendisler getirerek başlamış; çimento, kireç ve tuğla gibi dönemine göre modern malzemeler kullandığı için çevresindeki geleneksel evlerden farklılaşmıştır. Ev, Mısır Denizcilik Şirketi'nin kurucusu Talat Harb'ın dikkatini çekti ve Cidde'deki «Mısır Oteli» şubesi olarak seçildi; elektrik, vantilatör ve buzdolaplarıyla donatılmış olması nedeniyle özellikle Mısır'dan gelen hacıların uğrak oteli oldu. 1944 yılında ise on yıllar boyunca Aramco'nun Cidde ofislerinin merkezi haline geldi ve bu nedenle günümüzde «Aramco Evi» olarak da bilinir.",
+      "fr": "La maison Zenel, ou maison de Youssef Zenel Ali Reza, se trouve dans le quartier Al-Sham, face au rempart nord de Djeddah. Cheikh Youssef ben Zenel Ali Reza en commença la construction en 1930 avec le concours d'artisans et d'ingénieurs venus d'Inde, en employant des matériaux modernes pour l'époque comme le ciment, la chaux et la brique, ce qui la distingua des maisons traditionnelles voisines. La demeure attira l'attention de Talaat Harb, fondateur de la compagnie maritime Misr, qui la choisit pour abriter la succursale de l'« Hôtel Misr » à Djeddah ; elle devint un hôtel prisé des pèlerins, notamment d'Égypte, car elle était équipée d'électricité, de ventilateurs et de réfrigérateurs. En 1944, elle devint pour des décennies le siège des bureaux d'Aramco à Djeddah, d'où son surnom actuel de « Maison Aramco »."
+    },
+    "quickFact": {
+      "ar": "يُنسب البيت لعائلة زينل علي رضا، من أقدم العائلات التجارية في جدة.",
+      "en": "The house is attributed to the Zenel Ali Reza family, one of the oldest merchant families in Jeddah.",
+      "ur": "یہ گھر زینل علی رضا خاندان سے منسوب ہے، جو جدہ کے قدیم ترین تجارتی خاندانوں میں سے ایک ہے۔",
+      "id": "Rumah ini dinisbatkan kepada keluarga Zenel Ali Reza, salah satu keluarga pedagang tertua di Jeddah.",
+      "tr": "Ev, Cidde'nin en köklü tüccar ailelerinden biri olan Zeynel Ali Rıza ailesine aittir.",
+      "fr": "La maison est rattachée à la famille Zenel Ali Reza, l'une des plus anciennes familles commerçantes de Djeddah."
+    },
+    "sources": [
+      {
+        "kind": "official",
+        "source": "Google Arts & Culture (برنامج جدة التاريخية / وزارة الثقافة)",
+        "title": "Bayt Zenel: Jeddah's Architectural Evolution",
+        "url": "https://artsandculture.google.com/story/9wVx4xrCvwgB0w"
+      },
+      {
+        "kind": "press",
+        "source": "اليوم",
+        "title": "بيت زينل في حارة الشام",
+        "url": "https://alyaum.com/articles/6495080"
+      }
+    ]
+  },
+  {
+    "id": "bab-makkah",
+    "order": 7,
+    "image": "/images/landmarks/bab-makkah.jpg",
+    "lat": 21.48528,
+    "lng": 39.19044,
+    "name": {
+      "ar": "باب مكة",
+      "en": "Bab Makkah",
+      "ur": "باب مکہ",
+      "id": "Bab Makkah",
+      "tr": "Mekke Kapısı (Bab-ı Mekke)",
+      "fr": "Bab Makkah (Porte de La Mecque)"
+    },
+    "type": {
+      "ar": "بوابة السور الشرقية",
+      "en": "Eastern Wall Gate",
+      "ur": "فصیل کا مشرقی دروازہ",
+      "id": "Gerbang Tembok Timur",
+      "tr": "Doğu Sur Kapısı",
+      "fr": "Porte orientale du rempart"
+    },
+    "story": {
+      "ar": "باب مكة هو البوابة الشرقية لسور جدة، ويقع أمام سوق البدو. بنى الأمير المملوكي حسين الكردي سور جدة نحو عام ١٥٠٩م لحماية المدينة من غارات البرتغاليين، وكان للسور في البداية بابان: واحد من جهة البحر وآخر من جهة مكة، وهو باب مكة. كانت الأبواب تُغلق بعد صلاة العشاء وتُفتح عند الفجر. ومن هذا الباب كان يمرّ الحجاج والمعتمرون متجهين إلى مكة، وكان معبرًا للجنائز نحو مقبرة الأسد خارج السور. أُزيل السور لاحقًا مع توسّع المدينة، وبقي الباب شاهدًا عليه.",
+      "en": "Bab Makkah is the eastern gate of Jeddah's wall, located in front of Souq Al-Badu. The Mamluk Emir Hussein Al-Kurdi built the wall of Jeddah around 1509 CE to protect the city from Portuguese raids, and the wall initially had two gates: one facing the sea and another facing Makkah, which is Bab Makkah. The gates were closed after the Isha prayer and opened at dawn. Through this gate, Hajj and Umrah pilgrims passed on their way to Makkah, and it served as the passage for funeral processions toward Al-Asad Cemetery outside the wall. The wall was later removed as the city expanded, while the gate remained as a witness to it.",
+      "ur": "باب مکہ جدہ کی فصیل کا مشرقی دروازہ ہے، اور سوق البدو کے سامنے واقع ہے۔ مملوک امیر حسین الکردی نے پرتگالی حملوں سے شہر کی حفاظت کے لیے تقریباً 1509 عیسوی میں جدہ کی فصیل تعمیر کی، اور شروع میں فصیل کے دو دروازے تھے: ایک سمندر کی جانب اور دوسرا مکہ کی جانب، جو باب مکہ ہے۔ دروازے عشاء کی نماز کے بعد بند کر دیے جاتے اور فجر کے وقت کھولے جاتے تھے۔ اسی دروازے سے حج و عمرہ کے زائرین مکہ کی طرف جاتے تھے، اور فصیل سے باہر مقبرۃ الاسد کی طرف جنازے بھی اسی راستے سے گزرتے تھے۔ بعد میں شہر کی توسیع کے ساتھ فصیل ہٹا دی گئی، اور یہ دروازہ اس کی نشانی کے طور پر باقی رہا۔",
+      "id": "Bab Makkah adalah gerbang timur tembok kota Jeddah yang terletak di depan Souq Al-Badu. Amir Mamluk Hussein Al-Kurdi membangun tembok Jeddah sekitar tahun 1509 M untuk melindungi kota dari serangan Portugis; pada awalnya tembok itu memiliki dua gerbang: satu di sisi laut dan satu lagi di arah Makkah, yaitu Bab Makkah. Gerbang-gerbang itu ditutup setelah salat Isya dan dibuka saat fajar. Melalui gerbang inilah para jamaah haji dan umrah melintas menuju Makkah, serta menjadi jalur iring-iringan jenazah menuju Pemakaman Al-Asad di luar tembok. Tembok tersebut kemudian dibongkar seiring meluasnya kota, sementara gerbangnya tetap berdiri sebagai saksi sejarah.",
+      "tr": "Bab-ı Mekke, Cidde surunun doğu kapısıdır ve Bedevi Çarşısı'nın (Suk el-Bedev) önünde yer alır. Memlük Emiri Hüseyin el-Kürdi, şehri Portekiz akınlarından korumak için yaklaşık 1509 yılında Cidde surunu inşa etmiştir; surun başlangıçta iki kapısı vardı: biri deniz tarafında, diğeri Mekke tarafında olan Bab-ı Mekke. Kapılar yatsı namazından sonra kapatılır, şafak vaktinde açılırdı. Hac ve umre yolcuları Mekke'ye doğru bu kapıdan geçer, ayrıca sur dışındaki Esed Mezarlığı'na giden cenazeler de buradan çıkarılırdı. Şehir büyüdükçe sur daha sonra kaldırıldı, kapı ise surun tanığı olarak ayakta kaldı.",
+      "fr": "Bab Makkah est la porte orientale du rempart de Djeddah, située face au Souk Al-Badu. L'émir mamelouk Hussein Al-Kurdi fit bâtir le rempart de Djeddah vers 1509 pour protéger la ville des raids portugais ; à l'origine, le rempart comptait deux portes : l'une côté mer et l'autre côté La Mecque, à savoir Bab Makkah. Les portes étaient fermées après la prière d'Al-Icha et ouvertes à l'aube. C'est par cette porte que passaient les pèlerins du Hajj et de la Omra en route vers La Mecque, et elle servait aussi de passage pour les convois funéraires vers le cimetière Al-Asad, hors les murs. Le rempart fut démoli par la suite avec l'expansion de la ville, et la porte en demeura le témoin."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "official",
+        "source": "واس عبر صحيفة الجزيرة",
+        "title": "باب مكة",
+        "url": "https://al-jazirah.com/2023/20230411/ln19.htm"
+      },
+      {
+        "kind": "press",
+        "source": "العربية",
+        "title": "باب مكة الذي منع الغزاة من دخول جدة (29/05/2017)",
+        "url": "https://alarabiya.net"
+      },
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "بوابات جدة التاريخية",
+        "url": "https://okaz.com.sa/article/476357"
+      }
+    ]
+  },
+  {
+    "id": "bab-sharif",
+    "order": 8,
+    "image": "/images/landmarks/bab-sharif.jpg",
+    "lat": 21.48195,
+    "lng": 39.18868,
+    "name": {
+      "ar": "باب شريف",
+      "en": "Bab Sharif",
+      "ur": "باب شریف",
+      "id": "Bab Sharif",
+      "tr": "Bab-ı Şerif",
+      "fr": "Bab Sharif"
+    },
+    "type": {
+      "ar": "بوابة السور الجنوبية",
+      "en": "Southern Wall Gate",
+      "ur": "فصیل کا جنوبی دروازہ",
+      "id": "Gerbang Tembok Selatan",
+      "tr": "Güney Sur Kapısı",
+      "fr": "Porte méridionale du rempart"
+    },
+    "story": {
+      "ar": "باب شريف هو البوابة الجنوبية لسور جدة، ويقع أمام «برحة العقيلي». كان أهل جدة يخرجون منه للتبضّع من «حراج العصر» خارج السور. ويُروى أنه سُمّي بهذا الاسم نسبة إلى الشريف الذي كان يتولى إدارة المدينة آنذاك، إذ كان يدخل ويخرج منه. وبقربه نشأ «سوق باب شريف»، أحد أقدم أسواق جدة الشعبية.",
+      "en": "Bab Sharif is the southern gate of Jeddah's wall, located in front of \"Barhat Al-Uqayli.\" The people of Jeddah used to exit through it to shop at \"Haraj Al-Asr\" outside the wall. It is narrated that it was named after the Sharif who governed the city at that time, as he used to enter and leave through it. Nearby grew \"Souq Bab Sharif,\" one of Jeddah's oldest traditional markets.",
+      "ur": "باب شریف جدہ کی فصیل کا جنوبی دروازہ ہے، اور «برحۃ العقیلی» کے سامنے واقع ہے۔ جدہ کے لوگ فصیل سے باہر «حراج العصر» سے خریداری کے لیے اسی دروازے سے نکلتے تھے۔ روایت کیا جاتا ہے کہ اس کا یہ نام اس شریف کی نسبت سے رکھا گیا جو اس وقت شہر کا انتظام سنبھالتے تھے، کیونکہ وہ اسی دروازے سے آتے جاتے تھے۔ اس کے قریب «سوق باب شریف» قائم ہوا، جو جدہ کے قدیم ترین عوامی بازاروں میں سے ایک ہے۔",
+      "id": "Bab Sharif adalah gerbang selatan tembok Jeddah yang terletak di depan \"Barhat Al-Uqayli.\" Penduduk Jeddah biasa keluar melalui gerbang ini untuk berbelanja di \"Haraj Al-Asr\" di luar tembok. Diriwayatkan bahwa gerbang ini dinamai menurut Syarif yang memimpin kota pada masa itu, karena beliau keluar masuk melaluinya. Di dekatnya tumbuh \"Souq Bab Sharif,\" salah satu pasar rakyat tertua di Jeddah.",
+      "tr": "Bab-ı Şerif, Cidde surunun güney kapısıdır ve «Berhatü'l-Ukayli» meydanının önünde yer alır. Cidde halkı sur dışındaki «Haracü'l-Asr» pazarından alışveriş yapmak için buradan çıkardı. Rivayet edildiğine göre adını o dönemde şehri yöneten Şerif'ten almıştır, zira o da bu kapıdan girip çıkardı. Yakınında Cidde'nin en eski halk çarşılarından biri olan «Bab-ı Şerif Çarşısı» doğmuştur.",
+      "fr": "Bab Sharif est la porte méridionale du rempart de Djeddah, située face à « Barhat Al-Uqayli ». Les habitants de Djeddah en sortaient pour faire leurs emplettes au « Haraj Al-Asr » hors des murs. On rapporte qu'elle doit son nom au chérif qui administrait alors la ville, car il y entrait et en sortait. À proximité s'est développé le « Souk Bab Sharif », l'un des plus anciens marchés populaires de Djeddah."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "٨ أبواب لحماية سكان جدة القديمة",
+        "url": "https://okaz.com.sa/article/895094"
+      },
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "سوق باب شريف (سبب التسمية)",
+        "url": "https://okaz.com.sa/article/1055860"
+      },
+      {
+        "kind": "press",
+        "source": "الشرق الأوسط",
+        "title": "جدة التاريخية.. ثمانية أبواب",
+        "url": "https://aawsat.com/node/103276"
+      }
+    ]
+  },
+  {
+    "id": "bab-jadeed",
+    "order": 9,
+    "image": "/images/landmarks/bab-jadeed.jpg",
+    "lat": 21.4903,
+    "lng": 39.1879,
+    "name": {
+      "ar": "باب جديد",
+      "en": "Bab Jadeed",
+      "ur": "باب جدید",
+      "id": "Bab Jadeed",
+      "tr": "Bab-ı Cedid",
+      "fr": "Bab Jadeed"
+    },
+    "type": {
+      "ar": "بوابة السور الشمالية",
+      "en": "Northern Wall Gate",
+      "ur": "فصیل کا شمالی دروازہ",
+      "id": "Gerbang Tembok Utara",
+      "tr": "Kuzey Sur Kapısı",
+      "fr": "Porte septentrionale du rempart"
+    },
+    "story": {
+      "ar": "باب جديد هو آخر بوابة بُنيت على سور جدة، وبُني في مطلع العهد السعودي، في نهاية الثلاثينيات وبداية الأربعينيات الميلادية، ولهذا سُمّي «جديد». يقع في الجهة الشمالية من السور، شرق باب المدينة، ويُطلّ على حارة المظلوم التي فيها مسجد الشافعي وسوق الجامع. وصُمّم بوابةً مزدوجة واسعة تسمح بمرور السيارات.",
+      "en": "Bab Jadeed is the last gate built on Jeddah's wall; it was built at the dawn of the Saudi era, in the late 1930s and early 1940s, which is why it was named \"Jadeed\" (New). It is located on the northern side of the wall, east of Bab Al-Madinah, overlooking the Al-Mazloum quarter where Al-Shafi'i Mosque and Souq Al-Jami' are situated. It was designed as a wide double gate allowing cars to pass through.",
+      "ur": "باب جدید جدہ کی فصیل پر تعمیر ہونے والا آخری دروازہ ہے؛ یہ سعودی عہد کے آغاز میں، 1930 کی دہائی کے آخر اور 1940 کی دہائی کے اوائل میں بنایا گیا، اور اسی لیے اسے «جدید» (نیا) کہا گیا۔ یہ فصیل کی شمالی جانب باب المدینہ کے مشرق میں واقع ہے اور حارہ المظلوم کی طرف کھلتا ہے جہاں مسجد شافعی اور سوق الجامع ہیں۔ اسے ایک کشادہ دوہرے دروازے کے طور پر ڈیزائن کیا گیا تھا تاکہ گاڑیاں گزر سکیں۔",
+      "id": "Bab Jadeed adalah gerbang terakhir yang dibangun di tembok Jeddah; gerbang ini didirikan pada awal era Saudi, pada akhir tahun 1930-an dan awal 1940-an, sehingga dinamai \"Jadeed\" (Baru). Terletak di sisi utara tembok, di sebelah timur Bab Al-Madinah, gerbang ini menghadap Kampung Al-Mazloum tempat Masjid Al-Syafi'i dan Souq Al-Jami' berada. Gerbang ini dirancang sebagai gerbang ganda yang lebar sehingga dapat dilalui kendaraan.",
+      "tr": "Bab-ı Cedid, Cidde suru üzerine inşa edilen son kapıdır; Suudi döneminin başlangıcında, 1930'ların sonu ile 1940'ların başında yapıldığı için «Cedid» (Yeni) adını almıştır. Surun kuzey tarafında, Babü'l-Medine'nin doğusunda yer alır ve Şafii Camii ile Cami Çarşısı'nın bulunduğu El-Mazlum Mahallesi'ne bakar. Otomobillerin geçişine imkan verecek şekilde geniş bir çift kapı olarak tasarlanmıştır.",
+      "fr": "Bab Jadeed est la dernière porte construite sur le rempart de Djeddah ; elle fut édifiée au début de l'ère saoudienne, à la fin des années 1930 et au début des années 1940, d'où son nom de « Jadeed » (Nouvelle). Elle se situe sur le côté nord du rempart, à l'est de Bab Al-Madinah, et donne sur le quartier Al-Mazloum où se trouvent la mosquée Al-Chafi'i et le Souk Al-Jami'. Elle a été conçue comme une large porte double permettant le passage des voitures."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "٨ أبواب لحماية سكان جدة القديمة",
+        "url": "https://okaz.com.sa/article/895094"
+      },
+      {
+        "kind": "press",
+        "source": "الشرق الأوسط",
+        "title": "جدة التاريخية.. ثمانية أبواب",
+        "url": "https://aawsat.com/node/103276"
+      },
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "بوابات جدة التاريخية",
+        "url": "https://okaz.com.sa/article/476357"
+      }
+    ]
+  },
+  {
+    "id": "red-sea-museum",
+    "order": 10,
+    "image": "/images/landmarks/red-sea-museum.png",
+    "lat": 21.4847,
+    "lng": 39.18115,
+    "name": {
+      "ar": "متحف البحر الأحمر",
+      "en": "Red Sea Museum",
+      "ur": "بحیرہ احمر میوزیم",
+      "id": "Museum Laut Merah",
+      "tr": "Kızıldeniz Müzesi",
+      "fr": "Musée de la mer Rouge"
+    },
+    "type": {
+      "ar": "متحف · مبنى باب البنط",
+      "en": "Museum · Bab Al-Bunt Building",
+      "ur": "عجائب گھر · باب البنط عمارت",
+      "id": "Museum · Gedung Bab Al-Bunt",
+      "tr": "Müze · Babü'l-Bunt Binası",
+      "fr": "Musée · Bâtiment Bab Al-Bunt"
+    },
+    "story": {
+      "ar": "يقع متحف البحر الأحمر داخل مبنى «باب البنط» التاريخي عند التقاء البر بالبحر. كان البنط محطة رئيسة لاستقبال السفن التي تحمل الحجاج من أنحاء العالم الإسلامي إلى جدة، ومنه سافر الملك عبدالعزيز إلى مصر في زيارته التاريخية عام ١٩٤٥م. جدرانه مبنية بالحجر المنقبي، ورُمّم وفق معايير الاستدامة. افتتحته هيئة المتاحف ضمن مشروع إعادة إحياء جدة التاريخية، ليوثّق الإرث المادي وغير المادي والطبيعي للبحر الأحمر وموانيه.",
+      "en": "The Red Sea Museum is located inside the historic \"Bab Al-Bunt\" building where land meets sea. Al-Bunt was a main station for receiving ships carrying pilgrims from across the Islamic world to Jeddah, and from it King Abdulaziz traveled to Egypt on his historic visit in 1945. Its walls are built of coral limestone (mangabi stone), and it was restored according to sustainability standards. The Museums Commission opened it as part of the Historic Jeddah Revitalization Project to document the tangible, intangible, and natural heritage of the Red Sea and its ports.",
+      "ur": "بحیرہ احمر میوزیم تاریخی «باب البنط» کی عمارت کے اندر واقع ہے جہاں خشکی سمندر سے ملتی ہے۔ البنط عالم اسلام کے مختلف حصوں سے حجاج کو لے کر جدہ آنے والے بحری جہازوں کے استقبال کا ایک اہم مرکز تھا، اور اسی مقام سے شاہ عبدالعزیز نے 1945 میں مصر کے اپنے تاریخی دورے کا سفر کیا تھا۔ اس کی دیواریں منقبی پتھر سے بنی ہیں، اور اسے پائیداری کے معیارات کے مطابق بحال کیا گیا۔ عجائب گھروں کے کمیشن (ہیئۃ المتاحف) نے اسے تاریخی جدہ کی بحالی کے منصوبے کے تحت کھولا تاکہ بحیرہ احمر اور اس کی بندرگاہوں کے مادی، غیر مادی اور قدرتی ورثے کو محفوظ کیا جا سکے۔",
+      "id": "Museum Laut Merah terletak di dalam gedung bersejarah \"Bab Al-Bunt\" di pertemuan daratan dan laut. Al-Bunt dahulu merupakan stasiun utama untuk menyambut kapal-kapal yang membawa jamaah haji dari seluruh penjuru dunia Islam ke Jeddah, dan dari sinilah Raja Abdulaziz bertolak ke Mesir dalam kunjungan bersejarahnya pada tahun 1945. Dindingnya dibangun dari batu karang mangabi dan dipugar sesuai standar keberlanjutan. Komisi Museum meresmikannya dalam proyek revitalisasi Jeddah Bersejarah untuk mendokumentasikan warisan benda, takbenda, serta warisan alam Laut Merah dan pelabuhan-pelabuhannya.",
+      "tr": "Kızıldeniz Müzesi, kara ile denizin buluştuğu noktadaki tarihi «Babü'l-Bunt» binasının içinde yer alır. El-Bunt, İslam dünyasının dört bir yanından Cidde'ye hacıları taşıyan gemilerin karşılandığı ana istasyondu ve Kral Abdülaziz 1945 yılındaki tarihi Mısır ziyaretine buradan yola çıkmıştı. Duvarları mercan taşıyla (mangabi taşı) örülmüş olup sürdürülebilirlik standartlarına uygun şekilde restore edilmiştir. Müzeler Komisyonu tarafından Tarihi Cidde'yi Canlandırma Projesi kapsamında Kızıldeniz ve limanlarının somut, somut olmayan ve doğal mirasını belgelemek amacıyla açılmıştır.",
+      "fr": "Le Musée de la mer Rouge est installé dans le bâtiment historique « Bab Al-Bunt », là où la terre rejoint la mer. Al-Bunt était une station principale d'accueil des navires transportant les pèlerins venus de tout le monde islamique vers Djeddah, et c'est de là que le roi Abdelaziz embarqua pour sa visite historique en Égypte en 1945. Ses murs sont bâtis en pierre corallienne (mangabi), et il a été restauré selon des normes de durabilité. La Commission des musées l'a inauguré dans le cadre du projet de revitalisation du Djeddah historique afin de documenter le patrimoine matériel, immatériel et naturel de la mer Rouge et de ses ports."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "افتتاح متحف البحر الأحمر في مبنى باب البنط",
+        "url": "https://okaz.com.sa/local/na/2225598"
+      },
+      {
+        "kind": "press",
+        "source": "المدينة",
+        "title": "إدراج متحف وميناء البنط ضمن مشروع جدة التاريخية",
+        "url": "https://al-madina.com/ampArticle/754707"
+      },
+      {
+        "kind": "press",
+        "source": "الوطن",
+        "title": "متحف البحر الأحمر في مبنى باب البنط",
+        "url": "https://alwatan.com.sa/ampArticle/1173406"
+      }
+    ]
+  },
+  {
+    "id": "souq-al-alawi",
+    "order": 11,
+    "image": "/images/landmarks/souq-al-alawi.jpg",
+    "lat": 21.48485,
+    "lng": 39.18625,
+    "name": {
+      "ar": "سوق العلوي",
+      "en": "Souq Al-Alawi",
+      "ur": "سوق العلوی",
+      "id": "Souq Al-Alawi",
+      "tr": "El-Alevi Çarşısı",
+      "fr": "Souk Al-Alawi"
+    },
+    "type": {
+      "ar": "سوق شعبي · قلب البلد",
+      "en": "Traditional Market · Heart of Al-Balad",
+      "ur": "عوامی بازار · البلد کا دل",
+      "id": "Pasar Tradisional · Jantung Al-Balad",
+      "tr": "Geleneksel Çarşı · El-Beled'in Kalbi",
+      "fr": "Marché populaire · Cœur d'Al-Balad"
+    },
+    "story": {
+      "ar": "سوق العلوي هو القلب النابض لجدة التاريخية، وكان قديمًا نقطة تجمّع أغلب التجار. اشتهر بالبخور والعطور والتوابل والتمور والمكسرات، وفيه أسماء عطّارين قدامى وأسر تجارية عريقة. تُروى عنه رواية متداولة بأنه الطريق الذي مشى فيه الخليفة عثمان بن عفان نحو البحر حين جعل جدة مدخلًا للحجاج. وعلى امتداده وبقربه تقع مساجد عثمان بن عفان والشافعي والمعمار، ويطل عليه مدخل بيت المتبولي. ومن يدخل من باب مكة يجد شارعين: أحدهما إلى سوق البدو، والآخر إلى سوق العلوي.",
+      "en": "Souq Al-Alawi is the beating heart of Historic Jeddah and was historically the gathering point for most merchants. It became famous for incense, perfumes, spices, dates, and nuts, and is home to the names of veteran perfumers and long-established merchant families. A circulating tradition narrates that it is the path along which Caliph Othman bin Affan walked toward the sea when he made Jeddah an entry point for pilgrims. Along its stretch and nearby stand the mosques of Othman bin Affan, Al-Shafi'i, and Al-Mimar, and the entrance of Bait Al-Matbouli overlooks it. Whoever enters from Bab Makkah finds two streets: one leading to Souq Al-Badu, and the other to Souq Al-Alawi.",
+      "ur": "سوق العلوی تاریخی جدہ کا دھڑکتا دل ہے، اور قدیم زمانے میں زیادہ تر تاجروں کا مرکزِ اجتماع تھا۔ یہ بخور، عطر، مصالحہ جات، کھجوروں اور خشک میوہ جات کے لیے مشہور ہوا، اور یہاں قدیم عطاروں اور نامور تجارتی خاندانوں کے نام ملتے ہیں۔ اس کے بارے میں یہ روایت بیان کی جاتی ہے کہ یہ وہی راستہ ہے جس پر خلیفہ عثمان بن عفان سمندر کی طرف چلے تھے جب انہوں نے جدہ کو حجاج کا دروازہ مقرر کیا۔ اس کے کنارے اور قرب و جوار میں مسجد عثمان بن عفان، مسجد شافعی اور مسجد المعمار واقع ہیں، اور بیت المتبولی کا دروازہ اسی کی طرف کھلتا ہے۔ جو شخص باب مکہ سے داخل ہوتا ہے اسے دو سڑکیں ملتی ہیں: ایک سوق البدو کی طرف اور دوسری سوق العلوی کی طرف۔",
+      "id": "Souq Al-Alawi adalah jantung yang berdetak di Jeddah Bersejarah dan dahulu menjadi titik berkumpulnya sebagian besar pedagang. Pasar ini terkenal dengan dupa, parfum, rempah-rempah, kurma, dan kacang-kacangan, serta menyimpan nama-nama peracik wewangian lama dan keluarga dagang terpandang. Sebuah riwayat yang beredar menuturkan bahwa pasar ini adalah jalan yang dilalui Khalifah Utsman bin Affan menuju laut ketika beliau menjadikan Jeddah sebagai pintu masuk bagi para jamaah haji. Di sepanjang dan di dekatnya berdiri masjid Utsman bin Affan, Al-Syafi'i, dan Al-Mimar, serta pintu masuk Rumah Al-Matbouli menghadap ke arahnya. Siapa pun yang masuk dari Bab Makkah akan menjumpai dua jalan: satu menuju Souq Al-Badu, dan yang lainnya menuju Souq Al-Alawi.",
+      "tr": "El-Alevi Çarşısı, Tarihi Cidde'nin atan kalbidir ve eskiden tüccarların çoğunun buluşma noktasıydı. Tütsü, parfüm, baharat, hurma ve kuruyemişleriyle ünlenmiş olup içinde eski attarların ve köklü tüccar ailelerin isimlerini barındırır. Hakkında aktarılan bir rivayete göre burası, Halife Osman bin Affan'ın Cidde'yi hacılar için giriş kapısı yaptığı sırada denize doğru yürüdüğü yoldur. Çarşı boyunca ve yakınında Osman bin Affan, Şafii ve El-Mimar camileri yer alır; El-Metbuli Evi'nin girişi de buraya bakar. Bab-ı Mekke'den giren kişi iki caddeyle karşılaşır: biri Bedevi Çarşısı'na, diğeri ise El-Alevi Çarşısı'na çıkar.",
+      "fr": "Le Souk Al-Alawi est le cœur battant du Djeddah historique et constituait autrefois le point de rassemblement de la plupart des marchands. Réputé pour l'encens, les parfums, les épices, les dattes et les fruits secs, il porte la mémoire d'anciens parfumeurs et de vénérables familles commerçantes. Une tradition répandue rapporte que c'est le chemin qu'emprunta le calife Othman ibn Affan vers la mer lorsqu'il fit de Djeddah une porte d'entrée pour les pèlerins. Le long de son tracé et à proximité se trouvent les mosquées d'Othman ibn Affan, d'Al-Chafi'i et d'Al-Mimar, et l'entrée de la maison Al-Matbouli donne sur le souk. Quiconque entre par Bab Makkah découvre deux rues : l'une menant au Souk Al-Badu, et l'autre au Souk Al-Alawi."
+    },
+    "quickFact": null,
+    "sources": [
+      {
+        "kind": "press",
+        "source": "عكاظ",
+        "title": "تمور وبخور وعطور (سوق العلوي)",
+        "url": "https://okaz.com.sa/local/na/2236311"
+      },
+      {
+        "kind": "press",
+        "source": "الاقتصادية",
+        "title": "سوق البدو وطريق سوق العلوي",
+        "url": "https://aleqt.com/2010/09/03/article_437660.html"
+      },
+      {
+        "kind": "official",
+        "source": "سعوديبيديا",
+        "title": "بيت المتبولي ومدخله على سوق العلوي",
+        "url": "https://saudipedia.com/ar/أين-يقع-بيت-المتبولي؟"
+      }
+    ]
+  }
+]
