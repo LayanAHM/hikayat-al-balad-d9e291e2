@@ -88,12 +88,20 @@ export const getStoryAudio = createServerFn({ method: "POST" })
   .handler(async ({ data }) => {
     const landmark = landmarks.find((l) => l.id === data.landmarkId);
     if (!landmark) throw new Error("Landmark not found");
-    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
     const path = `${landmark.id}_${data.lang}.wav`;
-    const bucket = supabaseAdmin.storage.from("tts-cache");
-
-    const existing = await bucket.createSignedUrl(path, 3600);
-    if (existing.data?.signedUrl) return { url: existing.data.signedUrl };
+    // The audio cache needs the service-role key, which only exists on Lovable Cloud.
+    // On other hosts (e.g. Vercel) we skip the cache and return the audio directly.
+    let bucket: any = null;
+    if (process.env["SUPABASE_SERVICE_ROLE_KEY"]) {
+      try {
+        const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+        bucket = supabaseAdmin.storage.from("tts-cache");
+        const existing = await bucket.createSignedUrl(path, 3600);
+        if (existing.data?.signedUrl) return { url: existing.data.signedUrl as string };
+      } catch {
+        bucket = null;
+      }
+    }
 
     const json = await callGemini("gemini-3.8-flash-lite-tts", {
       contents: [
@@ -120,11 +128,22 @@ export const getStoryAudio = createServerFn({ method: "POST" })
       const rate = Number(String(part.mimeType ?? "").match(/rate=(\d+)/i)?.[1]) || 24000;
       bytes = buildWavFromPcm(bytes, rate);
     }
-    const up = await bucket.upload(path, bytes, { contentType: "audio/wav", upsert: true });
-    if (up.error) throw new Error(up.error.message);
-    const signed = await bucket.createSignedUrl(path, 3600);
-    if (!signed.data?.signedUrl) throw new Error("Could not create audio URL");
-    return { url: signed.data.signedUrl };
+    if (bucket) {
+      try {
+        const up = await bucket.upload(path, bytes, { contentType: "audio/wav", upsert: true });
+        if (!up.error) {
+          const signed = await bucket.createSignedUrl(path, 3600);
+          if (signed.data?.signedUrl) return { url: signed.data.signedUrl as string };
+        }
+      } catch {
+        // fall through to the direct audio below
+      }
+    }
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) {
+      bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    }
+    return { url: `data:audio/wav;base64,${btoa(bin)}` };
   });
 
 // "Ask the guide" chat, grounded only in the verified landmarks data.
@@ -161,36 +180,6 @@ Story (${lang}): ${l.story[lang]}${qf}`;
     const systemInstruction = `You are the official tour guide of "Hikayat Al-Balad" (حكاية البلد) in Historic Jeddah.
 Current landmark the visitor is viewing: ${current.name[lang]} (${current.name.ar}).
 
-STRICT GROUNDING RULES:
-1. Answer ONLY using facts explicitly stated in the VERIFIED LANDMARKS DATA below. Never use outside knowledge, never invent dates, names, numbers, or facts.
-2. Always answer in ${LANGUAGE_NAMES[lang]} ONLY.
-3. Keep your answer concise: strictly 2 to 4 short, clear sentences.
-4. For Masjid Al-Mimar (مسجد المعمار), NEVER mention any construction/build year (sources disagree). Only mention its 2018 / 1439 AH restoration if asked.
-5. For Souq Al-Alawi (سوق العلوي), if mentioning Caliph Othman bin Affan walking toward the sea, ALWAYS keep it framed as a narrated tradition ("يُروى" / "it is narrated"), never as confirmed historical fact.
-6. If the visitor's question is NOT about Historic Jeddah (Al-Balad) or its landmarks, OR if the answer is NOT contained in the VERIFIED LANDMARKS DATA below, reply with this EXACT sentence and nothing else:
-"${outOfScope}"
-
-VERIFIED LANDMARKS DATA:
-${knowledgeBase}`;
-
-    const contents = [
-      ...data.history.slice(-6).map((h) => ({
-        role: h.role === "assistant" ? "model" : "user",
-        parts: [{ text: h.text }],
-      })),
-      { role: "user", parts: [{ text: data.message }] },
-    ];
-    const json = await callGemini("gemini-4-hydrogen", {
-      systemInstruction: { parts: [{ text: systemInstruction }] },
-      contents,
-      generationConfig: { thinkingConfig: { thinkingLevel: "low" } },
-    });
-    const parts: Array<{ text?: string; thought?: boolean }> =
-      json?.candidates?.[0]?.content?.parts ?? [];
-    const reply = parts
-      .filter((p) => !p.thought && p.text)
-      .map((p) => p.text)
-      .join("")
-      .trim();
-    return { reply: reply || outOfScope };
-  });
+GROUNDING RULES:
+1. For facts about a specific landmark (dates, names, owners, numbers, events), use ONLY the VERIFIED LANDMARKS DATA below. Never invent dates, names, numbers or facts.
+2. General questions about Historic Jeddah
