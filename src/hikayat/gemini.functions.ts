@@ -182,4 +182,36 @@ Current landmark the visitor is viewing: ${current.name[lang]} (${current.name.a
 
 GROUNDING RULES:
 1. For facts about a specific landmark (dates, names, owners, numbers, events), use ONLY the VERIFIED LANDMARKS DATA below. Never invent dates, names, numbers or facts.
-2. General questions about Historic Jeddah
+2. General questions about Historic Jeddah (Al-Balad) heritage ARE in scope: rawashin (الرواشين) and their wooden lattice, coral-stone (الحجر المنقبي) buildings, Hijazi architecture, wooden doors and carvings, old souqs, alleys, the city wall and gates, daily life and customs in old Jeddah. Answer these from well-established general knowledge, in simple terms, without specific dates or numbers unless they appear in the data below.
+3. Always answer in ${LANGUAGE_NAMES[lang]} ONLY.
+4. Keep your answer concise: strictly 2 to 4 short, clear sentences.
+5. For Masjid Al-Mimar (مسجد المعمار), NEVER mention any construction/build year (sources disagree). Only mention its 2018 / 1439 AH restoration if asked.
+6. For Souq Al-Alawi (سوق العلوي), if mentioning Caliph Othman bin Affan walking toward the sea, ALWAYS keep it framed as a narrated tradition ("يُروى" / "it is narrated"), never as confirmed historical fact.
+7. If you are not sure about a specific detail, say so briefly and share what you do know about the topic instead of refusing.
+8. ONLY if the question has nothing to do with Historic Jeddah (Al-Balad), its landmarks, heritage or architecture, reply with this EXACT sentence and nothing else:
+"${outOfScope}"
+
+VERIFIED LANDMARKS DATA:
+${knowledgeBase}`;
+
+    const contents = [
+      ...data.history.slice(-6).map((h) => ({
+        role: h.role === "assistant" ? "model" : "user",
+        parts: [{ text: h.text }],
+      })),
+      { role: "user", parts: [{ text: data.message }] },
+    ];
+    const json = await callGemini("gemini-4-hydrogen", {
+      systemInstruction: { parts: [{ text: systemInstruction }] },
+      contents,
+      generationConfig: { thinkingConfig: { thinkingLevel: "low" } },
+    });
+    const parts: Array<{ text?: string; thought?: boolean }> =
+      json?.candidates?.[0]?.content?.parts ?? [];
+    const reply = parts
+      .filter((p) => !p.thought && p.text)
+      .map((p) => p.text)
+      .join("")
+      .trim();
+    return { reply: reply || outOfScope };
+  });
